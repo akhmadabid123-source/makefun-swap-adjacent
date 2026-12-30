@@ -1,6 +1,7 @@
 # makefun-swap-adjacent
-[![make.fun](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2)
-[![rank](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2/akhmadabid123-source/makefun-swap-adjacent/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2)
-[![reward](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2/akhmadabid123-source/makefun-swap-adjacent/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2)
 
-Swaps adjacent Unicode code points on each line in Node 22.
+Byte golf entry: swap every adjacent pair of code points on each line of stdin, write to stdout. Odd trailing code point stays in place. Newlines preserved.
+
+[![make.fun](https://img.shields.io/badge/make.fun-entry-blue)](https://make.fun)
+[![Node](https://img.shields.io/badge/node-22-green)](https://nodejs.org)
+[![License](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
